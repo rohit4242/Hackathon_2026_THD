@@ -1,0 +1,8 @@
+modal
+pillow
+requests
+diffusers>=0.31.0
+transformers
+accelerate
+torch
+safetensors

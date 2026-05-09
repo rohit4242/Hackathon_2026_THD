@@ -1,0 +1,22 @@
+# Core CV
+ultralytics          # YOLO26m detection
+supervision          # ByteTrack player tracking + annotation utilities
+opencv-python        # video I/O and frame processing
+
+# Data & analytics
+numpy
+pandas
+matplotlib
+
+# AI summary
+openai
+
+# UI
+streamlit
+
+# Utilities
+python-dotenv
+
+# Training only (not needed to run the app)
+modal
+roboflow
