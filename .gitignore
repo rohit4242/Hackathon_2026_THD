@@ -1,0 +1,9 @@
+# YOLO / Ultralytics outputs (large)
+runs/
+
+# Large media — use Git LFS or host elsewhere if you need them in-repo
+*.mp4
+*.avi
+
+# Local weights (often >100MB; download via README / release assets)
+models/*.pt
